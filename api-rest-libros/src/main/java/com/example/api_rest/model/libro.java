@@ -1,3 +1,5 @@
+// Modelo de la entidad Libro con anotaciones JPA para mapeo a base de datos
+// Spring usará esta clase para saber cómo guardar y leer los datos de los libros en la base de datos relacional (MySQL, PostgreSQL, etc.)
 package com.example.api_rest.model;
 
 import jakarta.persistence.*;
